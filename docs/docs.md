@@ -4,6 +4,10 @@ Actualizado el 1 de octubre de 2026.
 
 ## Contenido y estado
 
+- [Marco teórico de Producción](../subsistemas/produccion/marco_teorico.md):
+  formulación inicial para estimar la cosecha de fríjol seco por periodo y
+  definir su conexión con el inventario.
+
 - [notas.md](notas.md): bitácora por fecha para ideas, preguntas, observaciones
   y posibles tareas; separada de las decisiones aprobadas.
 
